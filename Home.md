@@ -6,6 +6,8 @@
 Scheduling and maintaining assets are important in an engineering laboratory, or for that matter in any laboratory. Keeping track of the usage of all the tools manually is not easy, nor efficient. Hence, we will be implementing an automated web system that can be used in labs to assist its activities.<br>
 <br>
 The system will have features to maintain an inventory of all the equipment in the lab and will allow students to make reservations online for any tool such equipment. <br>
+<br>
+There will also be a feature to send scheduled reminders to the technical officers in charge of the lab about maintenance tasks that need to be carried out. This way all tools will be cleaned, restored and maintained on time. 
 
 
 
