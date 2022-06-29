@@ -13,5 +13,7 @@ Scheduling and maintaining assets are important in an engineering laboratory, of
 
 ![Screenshot (1881)](https://user-images.githubusercontent.com/73426961/176515614-ee66be89-c5c3-4536-87e7-de1a0eea7a9c.png)
 
+## Data Flow
 
+![dataflow](https://user-images.githubusercontent.com/73426961/176516485-7f7e8fd7-46de-460c-8f3f-1f9d62ae6ed9.png)
 
