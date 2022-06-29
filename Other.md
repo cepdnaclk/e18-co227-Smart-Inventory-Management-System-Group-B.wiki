@@ -9,3 +9,4 @@
 <br>
 
 > [Home](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki) <br>
+> [Database Design ](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki/Database-Design) <br>
