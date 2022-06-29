@@ -7,8 +7,8 @@ Scheduling and maintaining assets are important in an engineering laboratory, of
 
 ### Technologies
 
-- PHP
-- Blade
-- MySQL
-- Bootstrap
-- Node.js
+* PHP
+* Blade
+* MySQL
+* Bootstrap
+* Node.js
