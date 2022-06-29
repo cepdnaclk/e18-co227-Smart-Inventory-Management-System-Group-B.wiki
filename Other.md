@@ -6,3 +6,6 @@
 
 ![station](https://user-images.githubusercontent.com/73426961/176516763-cb8c37dc-6a42-4f17-9a78-213662b4e555.jpg)
 
+<br>
+
+> [Home](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki) <br>
