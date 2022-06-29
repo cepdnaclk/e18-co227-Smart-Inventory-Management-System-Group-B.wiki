@@ -1,3 +1,5 @@
+# The makerspace Lab
+
 ## The layout of the laboratory 
 
 ![lab_view](https://user-images.githubusercontent.com/73426961/176516715-02620007-d789-4cb0-9296-05aa9f877181.jpg)
