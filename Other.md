@@ -1,4 +1,4 @@
-# The makerspace Lab
+## _The makerspace Lab_
 
 ## The layout of the laboratory 
 
