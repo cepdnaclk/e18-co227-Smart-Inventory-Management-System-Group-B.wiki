@@ -1,15 +1,15 @@
-## Welcome to the e18-co227-Smart-Inventory-Management-System-Group-B wiki!
+# Welcome to the e18-co227-Smart-Inventory-Management-System-Group-B wiki!
 
 
-### Overview and content
+## Overview and content
 
 Scheduling and maintaining assets are important in an engineering laboratory, of for that matter any laboratory. Keeping track of the usage of all the tools manually is not easy, nor efficient. Hence, we will be implementing an automated web system that can be used in labs to assist its activities.
 
-### Languages
+## Languages
 
 ![Screenshot (1880)](https://user-images.githubusercontent.com/73426961/176515319-085b004e-dec0-4dde-b02b-b10662f3f672.png)
 
-### Technologies
+## Technologies
 
 ![Screenshot (1881)](https://user-images.githubusercontent.com/73426961/176515614-ee66be89-c5c3-4536-87e7-de1a0eea7a9c.png)
 
