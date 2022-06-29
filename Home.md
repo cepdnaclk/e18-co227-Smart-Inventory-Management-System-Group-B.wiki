@@ -1,4 +1,4 @@
-Welcome to the e18-co227-Smart-Inventory-Management-System-Group-B wiki!
+### Welcome to the e18-co227-Smart-Inventory-Management-System-Group-B wiki!
 
 
-## Overview and content
+#### Overview and content
