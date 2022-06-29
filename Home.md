@@ -3,7 +3,7 @@
 
 ## Overview and content
 
-Scheduling and maintaining assets are important in an engineering laboratory, of for that matter any laboratory. Keeping track of the usage of all the tools manually is not easy, nor efficient. Hence, we will be implementing an automated web system that can be used in labs to assist its activities.
+Scheduling and maintaining assets are important in an engineering laboratory, or for that matter any laboratory. Keeping track of the usage of all the tools manually is not easy, nor efficient. Hence, we will be implementing an automated web system that can be used in labs to assist its activities.
 
 ## Languages
 
