@@ -25,3 +25,4 @@ There will also be a feature to send scheduled reminders to the technical office
 
 
 > [Database Design ](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki/Database-Design)
+> [Other](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki/Other)
