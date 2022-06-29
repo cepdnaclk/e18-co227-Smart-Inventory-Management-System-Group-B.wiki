@@ -8,5 +8,5 @@
 
 <br>
 
-> [Home](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki) <br>
-> [Other](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki/Other)
+> Prev: [Home](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki) <br>
+> Next: [Other](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki/Other)
