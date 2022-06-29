@@ -24,4 +24,4 @@ There will also be a feature to send scheduled reminders to the technical office
 ![dataflow](https://user-images.githubusercontent.com/73426961/176516485-7f7e8fd7-46de-460c-8f3f-1f9d62ae6ed9.png)
 
 
-[Database Design ](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki/Database-Design)
+> [Database Design ](https://github.com/cepdnaclk/e18-co227-Smart-Inventory-Management-System-Group-B/wiki/Database-Design)
