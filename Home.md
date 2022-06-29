@@ -8,7 +8,7 @@ Scheduling and maintaining assets are important in an engineering laboratory, or
 The system will have features to maintain an inventory of all the equipment in the lab and will allow students to make reservations online for any such equipment. <br>
 <br>
 There will also be a feature to send scheduled reminders to the technical officers in charge of the lab about maintenance tasks that need to be carried out.<br>
-|   Example: Charge the battery today for 5 hours<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Example: Charge the battery today for 5 hours<br> 
 This way all tools will be cleaned, restored and maintained on time. 
 
 
