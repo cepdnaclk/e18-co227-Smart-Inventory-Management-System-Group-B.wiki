@@ -4,7 +4,8 @@
 
 ## Relational Schema
 
-![RelationalSchema](https://user-images.githubusercontent.com/73426961/176516183-41a20f0c-6bf2-49b9-9620-c8076fbb9d6b.png)
+![relationalschema](https://user-images.githubusercontent.com/73426961/182595383-4dfdb51e-fee2-44da-a3ab-726b28b8db85.png)
+
 
 <br>
 
